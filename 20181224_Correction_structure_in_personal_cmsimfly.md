@@ -3,3 +3,5 @@
 1224：進行架構性條整
 
 等待內文修正
+
+若想瀏覽前版本架構可循 "Add_Ice_shelf_finalprofect_ag1_and_Week_10-01_note"在 Nov 9 更新的版本紀錄
